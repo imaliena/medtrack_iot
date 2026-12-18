@@ -1,0 +1,8 @@
+Adafruit SSD1306
+Adafruit GFX Library
+Adafruit NeoPixel
+PubSubClient
+ArduinoJson
+NimBLE-Arduino
+Adafruit SH110X
+Rtc by Makuna

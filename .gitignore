@@ -1,0 +1,28 @@
+# Secrete (parole DB, Wi-Fi, MQTT) – NU se urcă pe GitHub
+wokwi/sketch/secrets.h
+.env
+.env.*
+!.env.example
+
+# Dependențe și fișiere generate
+vendor/
+node_modules/
+build/
+.gradle/
+.kotlin/
+local.properties
+.idea/
+*.iml
+*.apk
+
+# Laravel – fișiere temporare
+storage/logs/*.log
+storage/framework/views/*.php
+storage/framework/cache/data/*
+storage/framework/sessions/*
+!.gitignore
+
+# Windows
+Thumbs.db
+desktop.ini
+wokwi/sketch_original/

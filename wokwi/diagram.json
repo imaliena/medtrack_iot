@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "author": "Smart Pillbox Project - UPT (Schema Completa: Alimentare ON/OFF + Rezistente 330R + 3x WS2812B + 3x Reed + 4x Butoane)",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 20,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": -155,
+      "left": -55,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_power",
+      "top": -135,
+      "left": -175,
+      "attrs": {
+        "value": "1",
+        "label": "Comutator ON/OFF (Alimentare)"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_pwr",
+      "top": -75,
+      "left": -170,
+      "attrs": {
+        "color": "red",
+        "label": "Martor Alimentare 5V / TP4056"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_pwr",
+      "top": -25,
+      "left": -180,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": -145,
+      "left": 125,
+      "attrs": {
+        "volume": "0.2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "vibe_motor",
+      "top": -145,
+      "left": 210,
+      "attrs": {
+        "color": "purple",
+        "label": "Modul Vibratii PWM (GPIO 27)"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_ws1",
+      "top": 190,
+      "left": -155,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "ws_c1_1",
+      "top": 225,
+      "left": -160,
+      "attrs": {
+        "label": "LED Sertar 1 (GPIO 18)"
+      }
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "ws_c2_1",
+      "top": 225,
+      "left": -50,
+      "attrs": {
+        "label": "LED Sertar 2"
+      }
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "ws_c3_1",
+      "top": 225,
+      "left": 60,
+      "attrs": {
+        "label": "LED Sertar 3"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 295,
+      "left": -155,
+      "attrs": {
+        "color": "green",
+        "label": "Reed 1 (Sertar Sus)"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 295,
+      "left": -45,
+      "attrs": {
+        "color": "yellow",
+        "label": "Reed 2 (Sertar Mijloc)"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": 295,
+      "left": 65,
+      "attrs": {
+        "color": "blue",
+        "label": "Reed 3 (Sertar Jos)"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_set",
+      "top": 375,
+      "left": -145,
+      "attrs": {
+        "color": "white",
+        "label": "SET (GPIO 32)"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_plus",
+      "top": 375,
+      "left": -55,
+      "attrs": {
+        "color": "green",
+        "label": "PLUS + (GPIO 33)"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_minus",
+      "top": 375,
+      "left": 35,
+      "attrs": {
+        "color": "orange",
+        "label": "MINUS - (GPIO 26)"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_stop",
+      "top": 375,
+      "left": 125,
+      "attrs": {
+        "color": "red",
+        "label": "OK / STOP (GPIO 14)"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "esp:3V3",
+      "sw_power:3",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "sw_power:1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw_power:2",
+      "esp:15",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:2",
+      "led_pwr:A",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "led_pwr:C",
+      "r_pwr:1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "r_pwr:2",
+      "esp:GND.1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "oled:VCC",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "oled:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:22",
+      "oled:SCL",
+      "yellow",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:21",
+      "oled:SDA",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:25",
+      "buzzer:2",
+      "purple",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "buzzer:1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:27",
+      "vibe_motor:A",
+      "magenta",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "vibe_motor:C",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:18",
+      "r_ws1:1",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "r_ws1:2",
+      "ws_c1_1:DIN",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:5V",
+      "ws_c1_1:VDD",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:5V",
+      "ws_c2_1:VDD",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:5V",
+      "ws_c3_1:VDD",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "ws_c1_1:VSS",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "ws_c2_1:VSS",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "ws_c3_1:VSS",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:4",
+      "btn1:2.l",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "btn1:1.l",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:16",
+      "btn2:2.l",
+      "orange",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "btn2:1.l",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:17",
+      "btn3:2.l",
+      "blue",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "btn3:1.l",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:14",
+      "btn_stop:2.l",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "btn_stop:1.l",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:32",
+      "btn_set:2.l",
+      "white",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "btn_set:1.l",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:33",
+      "btn_plus:2.l",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "btn_plus:1.l",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:26",
+      "btn_minus:2.l",
+      "orange",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "btn_minus:1.l",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ws_c1_1:DOUT",
+      "ws_c2_1:DIN",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ws_c2_1:DOUT",
+      "ws_c3_1:DIN",
+      "green",
+      [
+        "v0"
+      ]
+    ]
+  ]
+}

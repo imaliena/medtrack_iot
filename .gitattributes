@@ -1,0 +1,10 @@
+* text=auto
+*.pdf binary
+*.png binary
+*.webp binary
+*.wav binary
+*.jar binary
+*.ico binary
+*.zip binary
+gradlew text eol=lf
+*.bat text eol=crlf
