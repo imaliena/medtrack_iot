@@ -1,0 +1,32 @@
+MedTrack
+Copyright (c) 2026 Alexandra Rotaru-Balogh. Toate drepturile rezervate.
+
+Numele „MedTrack”, logo-ul, designul cutiei, codul sursă (aplicația Android,
+serverul, firmware-ul cutiei, pagina de prezentare) și documentația din acest
+repository aparțin autoarei.
+
+Codul este public doar pentru a putea fi consultat și evaluat. Fără acordul
+scris al autoarei nu este permisă:
+- copierea, modificarea sau publicarea lui, integral sau în parte;
+- folosirea lui într-un alt proiect, aplicație sau produs;
+- vânzarea lui sau folosirea în scop comercial;
+- folosirea numelui sau a logo-ului MedTrack.
+
+Excepție: codul poate fi citit, descărcat și rulat de profesorii evaluatori,
+pentru evaluarea proiectului.
+
+Bibliotecile externe folosite (de exemplu Laravel, Jetpack Compose, Adafruit,
+PubSubClient, ArduinoJson, NimBLE-Arduino, Rtc by Makuna) nu fac parte din
+această licență și rămân sub licențele autorilor lor.
+
+---
+
+MedTrack
+Copyright (c) 2026 Alexandra Rotaru-Balogh. All rights reserved.
+
+The MedTrack name, logo, box design, source code and documentation in this
+repository belong to the author. The code is public for viewing and evaluation
+only. Copying, modifying, redistributing or using it, in whole or in part, in
+any other project or for commercial purposes is not permitted without the
+author's written permission. Third-party libraries remain under their own
+licenses.

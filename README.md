@@ -43,3 +43,7 @@ Parolele nu sunt în repo. În locul lor sunt fișiere model:
 - pentru aplicație, `MQTT_USER` și `MQTT_PASS` se pun în `android-app/local.properties` sau ca secrete pe GitHub.
 
 Documentația completă a proiectului e predată separat.
+
+## Licență
+
+© 2026 Alexandra Rotaru-Balogh. Toate drepturile rezervate. Codul și numele MedTrack nu pot fi copiate sau folosite fără acordul meu. Detalii în [LICENSE](LICENSE).
