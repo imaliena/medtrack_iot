@@ -1,5 +1,8 @@
 <?php
 
+// MedTrack (c) 2026 Alexandra Rotaru-Balogh. Toate drepturile rezervate. Vezi LICENSE.
+
+
 namespace App\Console\Commands;
 
 use Illuminate\Console\Command;

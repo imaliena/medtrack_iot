@@ -1,3 +1,5 @@
+// MedTrack (c) 2026 Alexandra Rotaru-Balogh. Toate drepturile rezervate. Vezi LICENSE.
+
 package ro.aitdigital.medtrack.care
 
 import android.Manifest

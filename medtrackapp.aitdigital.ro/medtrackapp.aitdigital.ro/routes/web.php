@@ -1,5 +1,8 @@
 <?php
 
+// MedTrack (c) 2026 Alexandra Rotaru-Balogh. Toate drepturile rezervate. Vezi LICENSE.
+
+
 use Illuminate\Support\Facades\Route;
 
 // Pagina de prezentare (public/index.html). Dacă lipsește, rămâne pagina Laravel.

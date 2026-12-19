@@ -1,3 +1,5 @@
+// MedTrack (c) 2026 Alexandra Rotaru-Balogh. Toate drepturile rezervate. Vezi LICENSE.
+
 // Model pentru secrets.h 
 #pragma once
 

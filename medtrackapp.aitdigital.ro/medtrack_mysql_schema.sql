@@ -1,5 +1,6 @@
 -- ============================================================
 -- MedTrack - structura bazei de date MySQL
+-- (c) 2026 Alexandra Rotaru-Balogh. Toate drepturile rezervate. Vezi LICENSE.
 -- Importă acest fișier în phpMyAdmin -> baza de date <baza_ta_de_date>
 -- ============================================================
 
