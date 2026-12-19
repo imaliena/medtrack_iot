@@ -1,6 +1,5 @@
 # MedTrack: cutie inteligentă pentru medicamente
 
-Proiect sincretic, Universitatea Politehnica Timișoara.
 
 MedTrack e o cutie cu trei sertare (dimineață, prânz, seară) legată de o aplicație Android. La ora dozei se aprinde sertarul corect, sună cutia și sună și telefonul. Când deschizi sertarul, doza se bifează singură în aplicație. Un aparținător poate urmări de pe telefonul lui tratamentul unui părinte și primește pe loc confirmările sau dozele ratate.
 
